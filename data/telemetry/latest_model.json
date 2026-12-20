@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
   "github_user": "tanbaycu",
-  "updated_at_vn": "2026-12-20T12:07:04.089909+07:00",
+  "updated_at_vn": "2026-12-20T18:01:22.910454+07:00",
   "calendar_source": "github-graphql",
   "sample_days": 364,
   "ridge_harmonic": {
@@ -198,11 +198,11 @@
   "daily_plan": {
     "target_date": "2026-12-20",
     "profile": "adaptive",
-    "checkpoint": "afternoon",
+    "checkpoint": "evening",
     "organic_today": 56,
-    "already_synthetic_today": 0,
+    "already_synthetic_today": 52,
     "target_synthetic_today": 66,
-    "due_now": 52,
+    "due_now": 14,
     "stood_down": false,
     "mc_trials": 25000,
     "best_loss": 0.28101
@@ -220,7 +220,7 @@
     ],
     "mean_horizon_total": 2851.31,
     "best_realism_loss": 0.26624,
-    "elapsed_seconds": 0.1049
+    "elapsed_seconds": 0.0709
   },
   "audit_14d_vn": [
     {
@@ -277,7 +277,7 @@
     },
     {
       "date": "2026-12-20",
-      "count": 108
+      "count": 122
     }
   ]
 }
