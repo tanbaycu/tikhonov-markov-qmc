@@ -1,4 +1,3 @@
-{"date_vn":"2026-12-18","kind":"ridge_feature_trace","feature":"trend_quad","weight":0.073248,"lambda":10.0,"rank":2}
 {"date_vn":"2026-12-18","kind":"ridge_feature_trace","feature":"sin_wk_1","weight":-0.011394,"lambda":10.0,"rank":3}
 {"date_vn":"2026-12-18","kind":"ridge_feature_trace","feature":"cos_wk_1","weight":0.054711,"lambda":10.0,"rank":4}
 {"date_vn":"2026-12-18","kind":"ridge_feature_trace","feature":"sin_wk_2","weight":-0.093589,"lambda":10.0,"rank":5}
@@ -118,3 +117,4 @@
 {"date_vn":"2026-12-23","kind":"weekly_pca","weeks":52,"eigenvalues":[108410.805,8363.071],"pc1":[0.2916,0.3451,0.3469,0.4551,0.4121,0.4122,0.3588],"pc2":[-0.3751,-0.4551,-0.3848,0.6395,0.3011,0.0189,-0.0642]}
 {"date_vn":"2026-12-23","kind":"qmc_optimization","profile":"adaptive","checkpoint":"evening","trials":25000,"best_loss":0.16541,"session_mix":0.5478,"hawkes_dispersion":0.5828}
 {"date_vn":"2026-12-23","kind":"ridge_feature_trace","feature":"bias","weight":-0.013671,"lambda":10.0,"rank":0}
+{"date_vn":"2026-12-23","kind":"ridge_feature_trace","feature":"trend_linear","weight":0.308806,"lambda":10.0,"rank":1}
