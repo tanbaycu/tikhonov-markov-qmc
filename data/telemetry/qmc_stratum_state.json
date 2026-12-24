@@ -1,20 +1,20 @@
 {
-  "date_vn": "2026-12-23",
-  "checkpoint": "evening",
+  "date_vn": "2026-12-24",
+  "checkpoint": "afternoon",
   "profile": "adaptive",
-  "domain": "quant(spectral)",
-  "stratum": 6,
-  "batch_size": 33,
+  "domain": "quant(halton)",
+  "stratum": 1,
+  "batch_size": 124,
   "mc_trials": 25000,
   "halton_u4": [
-    0.703125,
-    0.08642,
-    0.168,
-    0.55102
+    0.830627,
+    0.71671,
+    0.121792,
+    0.323377
   ],
-  "tikhonov_proj": 220.8689,
-  "ergodic_expectation": 1.83556,
-  "spectral_gap": 0.09274,
-  "hawkes_intensity": 1.64734,
-  "best_loss": 0.16541
+  "tikhonov_proj": 233.9308,
+  "ergodic_expectation": 1.83887,
+  "spectral_gap": 0.09243,
+  "hawkes_intensity": 1.7831,
+  "best_loss": 0.26503
 }
