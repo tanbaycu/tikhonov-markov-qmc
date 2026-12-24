@@ -1,4 +1,3 @@
-{"date_vn":"2026-12-21","kind":"github_radar","topic":"machine-learning","checkpoint":"afternoon","items":[{"repo":"tensorflow/tensorflow","stars":200278,"lang":"C++","url":"https://github.com/tensorflow/tensorflow"},{"repo":"f/prompts.chat","stars":180451,"lang":"MDX","url":"https://github.com/f/prompts.chat"},{"repo":"huggingface/transformers","stars":170069,"lang":"Python","url":"https://github.com/huggingface/transformers"},{"repo":"rasbt/LLMs-from-scratch","stars":110290,"lang":"Jupyter Notebook","url":"https://github.com/rasbt/LLMs-from-scratch"}]}
 {"date_vn":"2026-12-21","kind":"github_radar","topic":"rust","checkpoint":"afternoon","items":[{"repo":"morluto/rea","stars":505874,"lang":"TypeScript","url":"https://github.com/morluto/rea"},{"repo":"farion1231/cc-switch","stars":162823,"lang":"Rust","url":"https://github.com/farion1231/cc-switch"},{"repo":"rustdesk/rustdesk","stars":136634,"lang":"Rust","url":"https://github.com/rustdesk/rustdesk"},{"repo":"rust-lang/rust","stars":121900,"lang":"Rust","url":"https://github.com/rust-lang/rust"}]}
 {"date_vn":"2026-12-21","kind":"markov_horizon","horizon_days":28,"combinatorial_paths":37252902984619140625,"stationary_dist":[0.27381,0.17497,0.17396,0.18715,0.19012],"spectral_gap":0.09197}
 {"date_vn":"2026-12-21","kind":"weekly_pca","weeks":52,"eigenvalues":[108410.805,8363.071],"pc1":[0.2916,0.3451,0.3469,0.4551,0.4121,0.4122,0.3588],"pc2":[-0.3751,-0.4551,-0.3848,0.6395,0.3011,0.0189,-0.0642]}
@@ -118,3 +117,4 @@
 {"date_vn":"2026-12-24","kind":"ridge_feature_trace","feature":"sin_wk_3","weight":0.011115,"lambda":10.0,"rank":7}
 {"date_vn":"2026-12-24","kind":"ridge_feature_trace","feature":"cos_wk_3","weight":0.0358,"lambda":10.0,"rank":8}
 {"date_vn":"2026-12-24","kind":"ridge_feature_trace","feature":"sin_month","weight":-0.075863,"lambda":10.0,"rank":9}
+{"date_vn":"2026-12-24","kind":"ridge_feature_trace","feature":"cos_month","weight":-0.005087,"lambda":10.0,"rank":10}
