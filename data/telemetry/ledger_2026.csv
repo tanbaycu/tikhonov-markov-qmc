@@ -8,3 +8,4 @@ date_vn,weekday,organic_count,synthetic_count,ridge_pred,markov_state,spectral_g
 2026-12-23,Wed,3,151,282.16,L3,0.0927,0.16541,live
 2026-12-24,Thu,0,158,228.00,L3,0.0924,0.26503,live
 2026-12-25,Fri,0,30,206.01,L3,0.0952,0.27090,live
+2026-12-26,Sat,0,36,125.69,L2,0.0913,0.17186,live
