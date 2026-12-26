@@ -1,4 +1,3 @@
-{"date_vn":"2026-12-23","kind":"ridge_feature_trace","feature":"cos_wk_3","weight":0.03515,"lambda":10.0,"rank":8}
 {"date_vn":"2026-12-23","kind":"ridge_feature_trace","feature":"sin_month","weight":-0.074664,"lambda":10.0,"rank":9}
 {"date_vn":"2026-12-23","kind":"ridge_feature_trace","feature":"cos_month","weight":-0.002608,"lambda":10.0,"rank":10}
 {"date_vn":"2026-12-23","kind":"ridge_feature_trace","feature":"is_weekend","weight":0.072879,"lambda":10.0,"rank":11}
@@ -118,3 +117,4 @@
 {"date_vn":"2026-12-26","kind":"ridge_feature_trace","feature":"sin_wk_2","weight":-0.09832,"lambda":25.0,"rank":5}
 {"date_vn":"2026-12-26","kind":"ridge_feature_trace","feature":"cos_wk_2","weight":0.056069,"lambda":25.0,"rank":6}
 {"date_vn":"2026-12-26","kind":"ridge_feature_trace","feature":"sin_wk_3","weight":0.004887,"lambda":25.0,"rank":7}
+{"date_vn":"2026-12-26","kind":"ridge_feature_trace","feature":"cos_wk_3","weight":0.028696,"lambda":25.0,"rank":8}
